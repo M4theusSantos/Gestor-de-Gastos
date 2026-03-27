@@ -1,0 +1,55 @@
+body {
+    background: linear-gradient(135deg, #0808b3 0%, #eb0404 100%);
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+.container {
+    max-width: 900px;
+}
+
+.card {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border: none;
+    border-radius: 15px;
+}
+
+.card-header {
+    background: linear-gradient(135deg, #eb0505 0%, #000000 100%);
+    color: white;
+    border-radius: 15px 15px 0 0 !important;
+}
+
+.total-card {
+    background: linear-gradient(135deg, #cd0f08 0%, #000001 100%);
+    color: white;
+    border-radius: 15px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(102, 126, 234, 0.1);
+}
+
+.animate-in {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
